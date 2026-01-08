@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: product
+  cloud:
+    nacos:
+      config:
+        server-addr: nacos:8848
+        namespace: public
+        group: DEFAULT_GROUP
+        file-extension: yml
+        name: product
+      discovery:
+        server-addr: nacos:8848
+        namespace: public
+        group: DEFAULT_GROUP
